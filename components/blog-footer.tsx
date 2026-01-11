@@ -8,9 +8,9 @@ export function BlogFooter() {
       <div className="container mx-auto px-4 py-12 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <div>
-            <h3 className="text-xl font-serif mb-4 text-accent-foreground">主婦の日々</h3>
+            <h3 className="text-xl font-serif mb-4 text-accent-foreground">主婦がAIと一緒に副業はじめました</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              日々の暮らしを丁寧に楽しむヒントをお届けする、主婦のライフスタイルブログです。
+              AIの力を借りて、未経験から始める「Vibe Coding」で新しい働き方を。主婦の挑戦ログ。
             </p>
           </div>
 
@@ -19,22 +19,22 @@ export function BlogFooter() {
             <ul className="space-y-2">
               <li>
                 <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  料理
+                  プログラミング
                 </Link>
               </li>
               <li>
                 <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  子育て
+                  副業
                 </Link>
               </li>
               <li>
                 <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  インテリア
+                  学習法
                 </Link>
               </li>
               <li>
                 <Link href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  暮らし
+                  AI活用
                 </Link>
               </li>
             </ul>
@@ -72,7 +72,7 @@ export function BlogFooter() {
         </div>
 
         <div className="pt-8 border-t border-border text-center">
-          <p className="text-xs text-muted-foreground">© 2025 主婦の日々. All rights reserved.</p>
+          <p className="text-xs text-muted-foreground">© 2025 主婦がAIと一緒に副業はじめました. All rights reserved.</p>
         </div>
       </div>
     </footer>

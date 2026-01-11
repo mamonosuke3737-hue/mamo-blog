@@ -8,21 +8,21 @@ export function BlogHeader() {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center space-x-2">
-            <h1 className="text-2xl md:text-3xl font-serif tracking-wider text-primary">主婦の日々</h1>
+            <h1 className="text-xl md:text-2xl font-serif tracking-wider text-primary">主婦がAIと一緒に副業はじめました</h1>
           </Link>
 
           <nav className="hidden md:flex items-center space-x-8">
             <Link href="#" className="text-sm font-medium text-foreground hover:text-primary transition-colors">
-              料理
+              プログラミング
             </Link>
             <Link href="#" className="text-sm font-medium text-foreground hover:text-primary transition-colors">
-              子育て
+              副業
             </Link>
             <Link href="#" className="text-sm font-medium text-foreground hover:text-primary transition-colors">
-              インテリア
+              学習法
             </Link>
             <Link href="#" className="text-sm font-medium text-foreground hover:text-primary transition-colors">
-              暮らし
+              AI活用
             </Link>
           </nav>
 

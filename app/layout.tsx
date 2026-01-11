@@ -12,8 +12,8 @@ const notoSerifJP = Noto_Serif_JP({
 })
 
 export const metadata: Metadata = {
-  title: "主婦の日々 - 暮らしを楽しむブログ",
-  description: "日々の暮らし、料理、子育て、インテリアなど、毎日を丁寧に楽しむヒントをお届けします。",
+  title: "主婦がAIと一緒に副業はじめました",
+  description: "AIを活用したプログラミング学習、副業への挑戦、そして日々の暮らし。主婦の新しい働き方を発信するブログです。",
   generator: "v0.app",
   icons: {
     icon: [
